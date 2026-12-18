@@ -1,0 +1,9 @@
+Настройка Render (Starter + disk):
+1. BOT_TOKEN — токен от @BotFather, задаётся в Environment, не в GitHub.
+2. ADMIN_IDS — ваш числовой Telegram ID.
+3. CHANNEL_ID — @имя_канала или -1001234567890; бот должен быть админом канала.
+4. DB_KEY — необязательный корректный Fernet-ключ. Без него создаётся secret.key в /data.
+5. DATA_DIR=/data и диск /data уже прописаны в render.yaml.
+6. WEBAPP_URL можно не задавать: код берёт RENDER_EXTERNAL_URL.
+7. После деплоя отправьте боту /channel: покажет канал, статус бота и права.
+8. Бесплатный Render не подходит: засыпает и не даёт постоянный диск для базы и фото.

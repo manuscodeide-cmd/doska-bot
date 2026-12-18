@@ -1,0 +1,831 @@
+[
+ {
+  "id": "Ammunation1Business",
+  "href": "/realty/businesses/Ammunation1Business",
+  "name": "Аммунация - у Белого Дома",
+  "eyebrow": "Оружейный магазин",
+  "image": "/media/auction/icons/business/Ammunation1Business.png?v=e5834bcf9e",
+  "price": 27100000,
+  "facets": {
+   "category": "Оружейный магазин"
+  }
+ },
+ {
+  "id": "Ammunation2Business",
+  "href": "/realty/businesses/Ammunation2Business",
+  "name": "Аммунация - у Кремля",
+  "eyebrow": "Оружейный магазин",
+  "image": "/media/auction/icons/business/Ammunation2Business.png?v=e5834bcf9e",
+  "price": 13000000,
+  "facets": {
+   "category": "Оружейный магазин"
+  }
+ },
+ {
+  "id": "Ammunation3Business",
+  "href": "/realty/businesses/Ammunation3Business",
+  "name": "Аммунация - Южный",
+  "eyebrow": "Оружейный магазин",
+  "image": "/media/auction/icons/business/Ammunation3Business.png?v=e5834bcf9e",
+  "price": 7400000,
+  "facets": {
+   "category": "Оружейный магазин"
+  }
+ },
+ {
+  "id": "Ammunation4Business",
+  "href": "/realty/businesses/Ammunation4Business",
+  "name": "Аммунация - Рублёвское",
+  "eyebrow": "Оружейный магазин",
+  "image": "/media/auction/icons/business/Ammunation4Business.png?v=e5834bcf9e",
+  "price": 13490000,
+  "facets": {
+   "category": "Оружейный магазин"
+  }
+ },
+ {
+  "id": "Ammunation5Business",
+  "href": "/realty/businesses/Ammunation5Business",
+  "name": "Аммунация - Деловой",
+  "eyebrow": "Оружейный магазин",
+  "image": "/media/auction/icons/business/Ammunation5Business.png?v=e5834bcf9e",
+  "price": 38300500,
+  "facets": {
+   "category": "Оружейный магазин"
+  }
+ },
+ {
+  "id": "Ammunation6Business",
+  "href": "/realty/businesses/Ammunation6Business",
+  "name": "Аммунация - Центральный",
+  "eyebrow": "Оружейный магазин",
+  "image": "/media/auction/icons/business/Ammunation6Business.png?v=e5834bcf9e",
+  "price": 38354000,
+  "facets": {
+   "category": "Оружейный магазин"
+  }
+ },
+ {
+  "id": "Ammunation7Business",
+  "href": "/realty/businesses/Ammunation7Business",
+  "name": "Аммунация - Исаково",
+  "eyebrow": "Оружейный магазин",
+  "image": "/media/auction/icons/business/Ammunation7Business.png?v=e5834bcf9e",
+  "price": 38354000,
+  "facets": {
+   "category": "Оружейный магазин"
+  }
+ },
+ {
+  "id": "BarBikersBusiness",
+  "href": "/realty/businesses/BarBikersBusiness",
+  "name": "Бар Байкеров",
+  "eyebrow": "Бар",
+  "price": 1000000,
+  "facets": {
+   "category": "Бар"
+  }
+ },
+ {
+  "id": "BarBahamaofMamasBusiness",
+  "href": "/realty/businesses/BarBahamaofMamasBusiness",
+  "name": "Bahama of Mamas",
+  "eyebrow": "Бар",
+  "price": 1000000,
+  "facets": {
+   "category": "Бар"
+  }
+ },
+ {
+  "id": "BarUpstairsBusiness",
+  "href": "/realty/businesses/BarUpstairsBusiness",
+  "name": "Бар 2й Этаж",
+  "eyebrow": "Бар",
+  "price": 1000000,
+  "facets": {
+   "category": "Бар"
+  }
+ },
+ {
+  "id": "BarUnicornBusiness",
+  "href": "/realty/businesses/BarUnicornBusiness",
+  "name": "Бар Единорог",
+  "eyebrow": "Бар",
+  "price": 1000000,
+  "facets": {
+   "category": "Бар"
+  }
+ },
+ {
+  "id": "Binco1Business",
+  "href": "/realty/businesses/Binco1Business",
+  "name": "Минихенд - Европорт",
+  "eyebrow": "Магазин одежды Binco",
+  "image": "/media/auction/icons/business/Binco1Business.png?v=e5834bcf9e",
+  "price": 14529000,
+  "facets": {
+   "category": "Магазин одежды Binco"
+  }
+ },
+ {
+  "id": "Binco2Business",
+  "href": "/realty/businesses/Binco2Business",
+  "name": "Минихенд - Центральный",
+  "eyebrow": "Магазин одежды Binco",
+  "image": "/media/auction/icons/business/Binco2Business.png?v=e5834bcf9e",
+  "price": 9107000,
+  "facets": {
+   "category": "Магазин одежды Binco"
+  }
+ },
+ {
+  "id": "Binco3Business",
+  "href": "/realty/businesses/Binco3Business",
+  "name": "Минихенд - У стрипклуба",
+  "eyebrow": "Магазин одежды Binco",
+  "image": "/media/auction/icons/business/Binco3Business.png?v=e5834bcf9e",
+  "price": 10136000,
+  "facets": {
+   "category": "Магазин одежды Binco"
+  }
+ },
+ {
+  "id": "Binco5Business",
+  "href": "/realty/businesses/Binco5Business",
+  "name": "Минихенд - Портовый",
+  "eyebrow": "Магазин одежды Binco",
+  "image": "/media/auction/icons/business/Binco5Business.png?v=e5834bcf9e",
+  "price": 10746000,
+  "facets": {
+   "category": "Магазин одежды Binco"
+  }
+ },
+ {
+  "id": "BobMulet1Business",
+  "href": "/realty/businesses/BobMulet1Business",
+  "name": "Bob Mulet 1",
+  "eyebrow": "Парикмахерская",
+  "price": 1000000,
+  "facets": {
+   "category": "Парикмахерская"
+  }
+ },
+ {
+  "id": "BobMulet2Business",
+  "href": "/realty/businesses/BobMulet2Business",
+  "name": "Bob Mulet 2",
+  "eyebrow": "Парикмахерская",
+  "price": 1000000,
+  "facets": {
+   "category": "Парикмахерская"
+  }
+ },
+ {
+  "id": "BobMulet3Business",
+  "href": "/realty/businesses/BobMulet3Business",
+  "name": "Bob Mulet 3",
+  "eyebrow": "Парикмахерская",
+  "price": 1000000,
+  "facets": {
+   "category": "Парикмахерская"
+  }
+ },
+ {
+  "id": "BobMulet4Business",
+  "href": "/realty/businesses/BobMulet4Business",
+  "name": "Bob Mulet 4",
+  "eyebrow": "Парикмахерская",
+  "price": 1000000,
+  "facets": {
+   "category": "Парикмахерская"
+  }
+ },
+ {
+  "id": "BobMulet5Business",
+  "href": "/realty/businesses/BobMulet5Business",
+  "name": "Bob Mulet 5",
+  "eyebrow": "Парикмахерская",
+  "price": 1000000,
+  "facets": {
+   "category": "Парикмахерская"
+  }
+ },
+ {
+  "id": "CarModding1Business",
+  "href": "/realty/businesses/CarModding1Business",
+  "name": "Тачка на прокачку - у Кремля",
+  "eyebrow": "Тюнинг-ателье",
+  "image": "/media/auction/icons/business/CarModding1Business.png?v=e5834bcf9e",
+  "price": 1000000,
+  "facets": {
+   "category": "Тюнинг-ателье"
+  }
+ },
+ {
+  "id": "CarModding2Business",
+  "href": "/realty/businesses/CarModding2Business",
+  "name": "Тачка на прокачку - Академ",
+  "eyebrow": "Тюнинг-ателье",
+  "image": "/media/auction/icons/business/CarModding2Business.png?v=e5834bcf9e",
+  "price": 1000000,
+  "facets": {
+   "category": "Тюнинг-ателье"
+  }
+ },
+ {
+  "id": "CarModding4Business",
+  "href": "/realty/businesses/CarModding4Business",
+  "name": "Тачка на прокачку - Южный",
+  "eyebrow": "Тюнинг-ателье",
+  "image": "/media/auction/icons/business/CarModding4Business.png?v=e5834bcf9e",
+  "price": 1000000,
+  "facets": {
+   "category": "Тюнинг-ателье"
+  }
+ },
+ {
+  "id": "CarModding5Business",
+  "href": "/realty/businesses/CarModding5Business",
+  "name": "Car Modding 5",
+  "eyebrow": "Тюнинг-ателье",
+  "price": 1000000,
+  "facets": {
+   "category": "Тюнинг-ателье"
+  }
+ },
+ {
+  "id": "CarModding6Business",
+  "href": "/realty/businesses/CarModding6Business",
+  "name": "Car Modding 6",
+  "eyebrow": "Тюнинг-ателье",
+  "price": 1000000,
+  "facets": {
+   "category": "Тюнинг-ателье"
+  }
+ },
+ {
+  "id": "CarShopCheap1Business",
+  "href": "/realty/businesses/CarShopCheap1Business",
+  "name": "Автосалон «Автомир»",
+  "eyebrow": "Автосалон",
+  "price": 100000000,
+  "facets": {
+   "category": "Автосалон"
+  }
+ },
+ {
+  "id": "CarShopMiddle1Business",
+  "href": "/realty/businesses/CarShopMiddle1Business",
+  "name": "Автосалон «FavoritAuto»",
+  "eyebrow": "Автосалон",
+  "image": "/media/auction/icons/business/CarShopMiddle1Business.png?v=e5834bcf9e",
+  "price": 22350000,
+  "facets": {
+   "category": "Автосалон"
+  }
+ },
+ {
+  "id": "CarShopPremium1Business",
+  "href": "/realty/businesses/CarShopPremium1Business",
+  "name": "Автосалон «PREMIUM»",
+  "eyebrow": "Автосалон",
+  "image": "/media/auction/icons/business/CarShopPremium1Business.png?v=e5834bcf9e",
+  "price": 42975000,
+  "facets": {
+   "category": "Автосалон"
+  }
+ },
+ {
+  "id": "CarShopSpecTransport1Business",
+  "href": "/realty/businesses/CarShopSpecTransport1Business",
+  "name": "Автосалон «СПЕЦТРАНСПОРТ»",
+  "eyebrow": "Автосалон",
+  "price": 100000000,
+  "facets": {
+   "category": "Автосалон"
+  }
+ },
+ {
+  "id": "FishingMarketBusiness",
+  "href": "/realty/businesses/FishingMarketBusiness",
+  "name": "Магаз рыбы",
+  "eyebrow": "Рыбный магазин",
+  "price": 1000000,
+  "facets": {
+   "category": "Рыбный магазин"
+  }
+ },
+ {
+  "id": "Ladyship1Business",
+  "href": "/realty/businesses/Ladyship1Business",
+  "name": "Love Empire 1",
+  "eyebrow": "Love Empire",
+  "price": 1000000,
+  "facets": {
+   "category": "Love Empire"
+  }
+ },
+ {
+  "id": "Ladyship2Business",
+  "href": "/realty/businesses/Ladyship2Business",
+  "name": "Love Empire 2",
+  "eyebrow": "Love Empire",
+  "price": 1000000,
+  "facets": {
+   "category": "Love Empire"
+  }
+ },
+ {
+  "id": "Ladyship3Business",
+  "href": "/realty/businesses/Ladyship3Business",
+  "name": "Love Empire 3",
+  "eyebrow": "Love Empire",
+  "price": 1000000,
+  "facets": {
+   "category": "Love Empire"
+  }
+ },
+ {
+  "id": "MakeUp1Business",
+  "href": "/realty/businesses/MakeUp1Business",
+  "name": "MakeUp 1",
+  "eyebrow": "Салон макияжа",
+  "price": 1000000,
+  "facets": {
+   "category": "Салон макияжа"
+  }
+ },
+ {
+  "id": "MakeUp2Business",
+  "href": "/realty/businesses/MakeUp2Business",
+  "name": "MakeUp 2",
+  "eyebrow": "Салон макияжа",
+  "price": 1000000,
+  "facets": {
+   "category": "Салон макияжа"
+  }
+ },
+ {
+  "id": "MakeUp3Business",
+  "href": "/realty/businesses/MakeUp3Business",
+  "name": "MakeUp 3",
+  "eyebrow": "Салон макияжа",
+  "price": 1000000,
+  "facets": {
+   "category": "Салон макияжа"
+  }
+ },
+ {
+  "id": "MakeUp4Business",
+  "href": "/realty/businesses/MakeUp4Business",
+  "name": "MakeUp 4",
+  "eyebrow": "Салон макияжа",
+  "price": 1000000,
+  "facets": {
+   "category": "Салон макияжа"
+  }
+ },
+ {
+  "id": "MakeUp5Business",
+  "href": "/realty/businesses/MakeUp5Business",
+  "name": "MakeUp 5",
+  "eyebrow": "Салон макияжа",
+  "price": 1000000,
+  "facets": {
+   "category": "Салон макияжа"
+  }
+ },
+ {
+  "id": "MosOil1Business",
+  "href": "/realty/businesses/MosOil1Business",
+  "name": "Мос-Oil - Бизнес район",
+  "eyebrow": "АЗС «МосОйл»",
+  "image": "/media/auction/icons/business/MosOil1Business.png?v=e5834bcf9e",
+  "price": 11000000,
+  "facets": {
+   "category": "АЗС «МосОйл»"
+  }
+ },
+ {
+  "id": "MosOil2Business",
+  "href": "/realty/businesses/MosOil2Business",
+  "name": "Мос-Oil - Южный",
+  "eyebrow": "АЗС «МосОйл»",
+  "image": "/media/auction/icons/business/MosOil2Business.png?v=e5834bcf9e",
+  "price": 6400000,
+  "facets": {
+   "category": "АЗС «МосОйл»"
+  }
+ },
+ {
+  "id": "MosOil3Business",
+  "href": "/realty/businesses/MosOil3Business",
+  "name": "Мос-Oil - на Кремлевской набережной",
+  "eyebrow": "АЗС «МосОйл»",
+  "image": "/media/auction/icons/business/MosOil3Business.png?v=e5834bcf9e",
+  "price": 6400000,
+  "facets": {
+   "category": "АЗС «МосОйл»"
+  }
+ },
+ {
+  "id": "MosOil4Business",
+  "href": "/realty/businesses/MosOil4Business",
+  "name": "Мос-Oil - Академический",
+  "eyebrow": "АЗС «МосОйл»",
+  "image": "/media/auction/icons/business/MosOil4Business.png?v=e5834bcf9e",
+  "price": 3270000,
+  "facets": {
+   "category": "АЗС «МосОйл»"
+  }
+ },
+ {
+  "id": "MosOilDonateBusiness",
+  "href": "/realty/businesses/MosOilDonateBusiness",
+  "name": "Лукоел - Академический",
+  "eyebrow": "АЗС «МосОйл»",
+  "price": 7000000,
+  "facets": {
+   "category": "АЗС «МосОйл»"
+  }
+ },
+ {
+  "id": "MosOil5Business",
+  "href": "/realty/businesses/MosOil5Business",
+  "name": "Мос-Oil 5",
+  "eyebrow": "АЗС «МосОйл»",
+  "image": "/media/auction/icons/business/MosOil5Business.png?v=e5834bcf9e",
+  "price": 2700000,
+  "facets": {
+   "category": "АЗС «МосОйл»"
+  }
+ },
+ {
+  "id": "MosOil7Business",
+  "href": "/realty/businesses/MosOil7Business",
+  "name": "Мос-Oil - Зарайск",
+  "eyebrow": "АЗС «МосОйл»",
+  "image": "/media/auction/icons/business/MosOil7Business.png?v=e5834bcf9e",
+  "price": 1900000,
+  "facets": {
+   "category": "АЗС «МосОйл»"
+  }
+ },
+ {
+  "id": "MosOil8Business",
+  "href": "/realty/businesses/MosOil8Business",
+  "name": "ГАЗПРО - Авторынок",
+  "eyebrow": "АЗС «МосОйл»",
+  "image": "/media/auction/icons/business/MosOil8Business.png?v=e5834bcf9e",
+  "price": 4651000,
+  "facets": {
+   "category": "АЗС «МосОйл»"
+  }
+ },
+ {
+  "id": "MosOil9Business",
+  "href": "/realty/businesses/MosOil9Business",
+  "name": "ГАЗПРО - Центральный",
+  "eyebrow": "АЗС «МосОйл»",
+  "image": "/media/auction/icons/business/MosOil9Business.png?v=e5834bcf9e",
+  "price": 3311000,
+  "facets": {
+   "category": "АЗС «МосОйл»"
+  }
+ },
+ {
+  "id": "MosOilBoatBusiness",
+  "href": "/realty/businesses/MosOilBoatBusiness",
+  "name": "Мос-Oil - Лодочная заправка",
+  "eyebrow": "АЗС «МосОйл»",
+  "price": 3311000,
+  "facets": {
+   "category": "АЗС «МосОйл»"
+  }
+ },
+ {
+  "id": "MovieMasksBusiness",
+  "href": "/realty/businesses/MovieMasksBusiness",
+  "name": "Маски Анонимус",
+  "eyebrow": "Другие магазины",
+  "image": "/media/auction/icons/business/MovieMasksBusiness.png?v=e5834bcf9e",
+  "price": 1000000,
+  "facets": {
+   "category": "Другие магазины"
+  }
+ },
+ {
+  "id": "TsumBusiness",
+  "href": "/realty/businesses/TsumBusiness",
+  "name": "Tsum",
+  "eyebrow": "Другие магазины",
+  "price": 1000000,
+  "facets": {
+   "category": "Другие магазины"
+  }
+ },
+ {
+  "id": "HypeBusiness",
+  "href": "/realty/businesses/HypeBusiness",
+  "name": "Hype-SHOP - Рынок",
+  "eyebrow": "Другие магазины",
+  "image": "/media/auction/icons/business/HypeBusiness.png?v=e5834bcf9e",
+  "price": 14799000,
+  "facets": {
+   "category": "Другие магазины"
+  }
+ },
+ {
+  "id": "Ponsonbys1Business",
+  "href": "/realty/businesses/Ponsonbys1Business",
+  "name": "Headerson - Исторический",
+  "eyebrow": "Бутик Ponsonbys",
+  "image": "/media/auction/icons/business/Ponsonbys1Business.png?v=e5834bcf9e",
+  "price": 1000000,
+  "facets": {
+   "category": "Бутик Ponsonbys"
+  }
+ },
+ {
+  "id": "Ponsonbys2Business",
+  "href": "/realty/businesses/Ponsonbys2Business",
+  "name": "Headerson - У ЦУМа",
+  "eyebrow": "Бутик Ponsonbys",
+  "image": "/media/auction/icons/business/Ponsonbys2Business.png?v=e5834bcf9e",
+  "price": 1000000,
+  "facets": {
+   "category": "Бутик Ponsonbys"
+  }
+ },
+ {
+  "id": "Ponsonbys3Business",
+  "href": "/realty/businesses/Ponsonbys3Business",
+  "name": "Headerson - Дальний Академический",
+  "eyebrow": "Бутик Ponsonbys",
+  "image": "/media/auction/icons/business/Ponsonbys3Business.png?v=e5834bcf9e",
+  "price": 16186000,
+  "facets": {
+   "category": "Бутик Ponsonbys"
+  }
+ },
+ {
+  "id": "Ponsonbys5Business",
+  "href": "/realty/businesses/Ponsonbys5Business",
+  "name": "Headerson - Сити",
+  "eyebrow": "Бутик Ponsonbys",
+  "price": 16186000,
+  "facets": {
+   "category": "Бутик Ponsonbys"
+  }
+ },
+ {
+  "id": "Suburban1Business",
+  "href": "/realty/businesses/Suburban1Business",
+  "name": "Glasha Gins - Исторический",
+  "eyebrow": "Магазин одежды Suburban",
+  "image": "/media/auction/icons/business/Suburban1Business.png?v=e5834bcf9e",
+  "price": 1000000,
+  "facets": {
+   "category": "Магазин одежды Suburban"
+  }
+ },
+ {
+  "id": "Suburban2Business",
+  "href": "/realty/businesses/Suburban2Business",
+  "name": "Glasha Gins - Цетральный",
+  "eyebrow": "Магазин одежды Suburban",
+  "image": "/media/auction/icons/business/Suburban2Business.png?v=e5834bcf9e",
+  "price": 1000000,
+  "facets": {
+   "category": "Магазин одежды Suburban"
+  }
+ },
+ {
+  "id": "Suburban3Business",
+  "href": "/realty/businesses/Suburban3Business",
+  "name": "Glasha Gins - У синдиката",
+  "eyebrow": "Магазин одежды Suburban",
+  "image": "/media/auction/icons/business/Suburban3Business.png?v=e5834bcf9e",
+  "price": 1000000,
+  "facets": {
+   "category": "Магазин одежды Suburban"
+  }
+ },
+ {
+  "id": "Suburban4Business",
+  "href": "/realty/businesses/Suburban4Business",
+  "name": "Glasha Gins - В подмосковье",
+  "eyebrow": "Магазин одежды Suburban",
+  "image": "/media/auction/icons/business/Suburban4Business.png?v=e5834bcf9e",
+  "price": 30529000,
+  "facets": {
+   "category": "Магазин одежды Suburban"
+  }
+ },
+ {
+  "id": "Suburban5Business",
+  "href": "/realty/businesses/Suburban5Business",
+  "name": "Glasha Gins - Сити",
+  "eyebrow": "Магазин одежды Suburban",
+  "price": 30529000,
+  "facets": {
+   "category": "Магазин одежды Suburban"
+  }
+ },
+ {
+  "id": "Tattoo1Business",
+  "href": "/realty/businesses/Tattoo1Business",
+  "name": "Tattoo 1",
+  "eyebrow": "Тату-салон",
+  "price": 1000000,
+  "facets": {
+   "category": "Тату-салон"
+  }
+ },
+ {
+  "id": "Tattoo2Business",
+  "href": "/realty/businesses/Tattoo2Business",
+  "name": "Tattoo 2",
+  "eyebrow": "Тату-салон",
+  "price": 1000000,
+  "facets": {
+   "category": "Тату-салон"
+  }
+ },
+ {
+  "id": "TwentyFourSeven1Business",
+  "href": "/realty/businesses/TwentyFourSeven1Business",
+  "name": "24 на 7 - У вокзала",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven1Business.png?v=e5834bcf9e",
+  "price": 1000000,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven2Business",
+  "href": "/realty/businesses/TwentyFourSeven2Business",
+  "name": "24 на 7 - у Белого Дома",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven2Business.png?v=e5834bcf9e",
+  "price": 6700000,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven3Business",
+  "href": "/realty/businesses/TwentyFourSeven3Business",
+  "name": "24 на 7 - Бизнес",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven3Business.png?v=e5834bcf9e",
+  "price": 4340000,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven4Business",
+  "href": "/realty/businesses/TwentyFourSeven4Business",
+  "name": "24 на 7 - Центральный",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven4Business.png?v=e5834bcf9e",
+  "price": 9900000,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven5Business",
+  "href": "/realty/businesses/TwentyFourSeven5Business",
+  "name": "24 на 7 - у Кремля",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven5Business.png?v=e5834bcf9e",
+  "price": 7500000,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven6Business",
+  "href": "/realty/businesses/TwentyFourSeven6Business",
+  "name": "24 на 7 - Южный",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven6Business.png?v=e5834bcf9e",
+  "price": 6600000,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven7Business",
+  "href": "/realty/businesses/TwentyFourSeven7Business",
+  "name": "24 на 7 - Академический",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven7Business.png?v=e5834bcf9e",
+  "price": 4675000,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven8Business",
+  "href": "/realty/businesses/TwentyFourSeven8Business",
+  "name": "24 на 7 - Европорт",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven8Business.png?v=e5834bcf9e",
+  "price": 4620000,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven9Business",
+  "href": "/realty/businesses/TwentyFourSeven9Business",
+  "name": "24 на 7 - У стадиона",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven9Business.png?v=e5834bcf9e",
+  "price": 9120000,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven10Business",
+  "href": "/realty/businesses/TwentyFourSeven10Business",
+  "name": "24 на 7 - Новый Академ",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven10Business.png?v=e5834bcf9e",
+  "price": 4495000,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven11Business",
+  "href": "/realty/businesses/TwentyFourSeven11Business",
+  "name": "24 на 7 - Окраины южного",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven11Business.png?v=e5834bcf9e",
+  "price": 11173305,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven12Business",
+  "href": "/realty/businesses/TwentyFourSeven12Business",
+  "name": "24 на 7 - Рублёвское",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven12Business.png?v=e5834bcf9e",
+  "price": 7405000,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven13Business",
+  "href": "/realty/businesses/TwentyFourSeven13Business",
+  "name": "24 на 7 - Пригород",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven13Business.png?v=e5834bcf9e",
+  "price": 5325300,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven14Business",
+  "href": "/realty/businesses/TwentyFourSeven14Business",
+  "name": "24 на 7 - Зарайск",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven14Business.png?v=e5834bcf9e",
+  "price": 7170390,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven15Business",
+  "href": "/realty/businesses/TwentyFourSeven15Business",
+  "name": "ВкусБерри - Деловой район",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven15Business.png?v=e5834bcf9e",
+  "price": 15973305,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ },
+ {
+  "id": "TwentyFourSeven16Business",
+  "href": "/realty/businesses/TwentyFourSeven16Business",
+  "name": "24 на 7 - У ЦГБ №7",
+  "eyebrow": "Магазин 24/7",
+  "image": "/media/auction/icons/business/TwentyFourSeven16Business.png?v=e5834bcf9e",
+  "price": 27950000,
+  "facets": {
+   "category": "Магазин 24/7"
+  }
+ }
+]

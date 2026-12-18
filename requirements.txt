@@ -1,0 +1,4 @@
+aiogram>=3.13,<4
+cryptography>=42
+aiohttp>=3.9
+pillow>=10

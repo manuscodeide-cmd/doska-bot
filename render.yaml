@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: doska-bot
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    healthCheckPath: /health
+    disk:
+      name: doska-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: CHANNEL_ID
+        sync: false
+      - key: MODERATION_CHAT_ID
+        value: "@Ad_Kupi_Prodai"
+      - key: MODERATOR_IDS
+        value: ""
+      - key: DB_KEY
+        sync: false
+      - key: DATA_DIR
+        value: /data
+      - key: SERVER_NAME
+        value: "Radmir RP, сервер 14"
