@@ -23,6 +23,12 @@ services:
         value: ""
       - key: DB_KEY
         sync: false
+      - key: OWNER_ID
+        sync: false
+      - key: ACCESS_KEYS
+        sync: false
+      - key: TRUST_PROXY
+        value: "1"
       - key: DATA_DIR
         value: /data
       - key: SERVER_NAME

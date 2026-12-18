@@ -11,16 +11,42 @@ _TMP = tempfile.mkdtemp(prefix="doska-test-")
 os.environ.setdefault("DATA_DIR", _TMP)
 os.environ.setdefault("DB_PATH", os.path.join(_TMP, "data.db"))
 os.environ["OWNER_ID"] = "111"
+os.environ["DOSKA_SKIP_DATA_MIGRATION"] = "1"
+os.environ["AD_INTERVAL"] = "0"
 os.environ.pop("BOT_TOKEN", None)  # токен не нужен для unit-тестов
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+import importlib  # noqa: E402
 import bot  # noqa: E402
+# env этого файла выставлен выше — перезагружаем модуль, чтобы его
+# конфиг победил, даже если bot уже импортировал другой тест
+bot = importlib.reload(bot)
+
+_ENV = {
+    "DATA_DIR": _TMP, "DB_PATH": os.path.join(_TMP, "data.db"),
+    "OWNER_ID": "111", "DOSKA_SKIP_DATA_MIGRATION": "1", "AD_INTERVAL": "0",
+    "BOT_TOKEN": None, "CHANNEL_ID": None, "MODERATION_CHAT_ID": None, "LOG_CHANNEL_ID": None,
+}
+
+def _fresh_bot():
+    """Перевыставляет env этого файла и перезагружает bot — при discover
+    все тестовые модули импортируются до запуска, поэтому env последнего
+    импортёра «побеждал» для всех. Вызывается в setUpClass каждого класса."""
+    for k, v in _ENV.items():
+        if v is None:
+            os.environ.pop(k, None)
+        else:
+            os.environ[k] = v
+    global bot
+    bot = importlib.reload(bot)
+
 
 
 class TestDB(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        _fresh_bot()
         bot.init_db()
 
     def test_tables_created(self):
@@ -37,8 +63,8 @@ class TestDB(unittest.TestCase):
 
 class TestValidation(unittest.TestCase):
     def test_nick(self):
-        ok = ["Name_Surname", "Ivan_Petrov", "Al_Bo"]
-        bad = ["Vlad_123", "Player1_X", "Иван_Петров", "Name!", "A" * 17 + "_" + "B" * 17, "A_B", "Name Surname_X"]
+        ok = ["Name_Surname", "Ivan_Petrov", "Al_Bo", "Vlad_123", "Иван_Петров", "Name_12"]
+        bad = ["Player1_X", "Name!", "A" * 17 + "_" + "B" * 17, "A_B", "Name Surname_X", "Name_", "_Name"]
         for n in ok:
             self.assertTrue(bot.NICK_RE.match(n), n)
         for n in bad:
@@ -64,10 +90,40 @@ class TestValidation(unittest.TestCase):
         self.assertIsNone(webapp.parse_price("нет цены"))
         self.assertIsNone(webapp.parse_price(""))
 
+    def test_cases_category(self):
+        self.assertIn("Кейсы", bot.CATEGORIES)
+        self.assertEqual(len(bot.CASES), 17)
+        for name in ("Форсаж", "Тёмные дела", "Велесова ночь 1", "Велесова ночь 2",
+                     "Оперской", "Новогодний", "Чёрное золото", "Охотничий",
+                     "Египетская сила", "Рождественский экспресс", "Путь воина",
+                     "Пиратский", "Проклятие Велеса", "Бандитский",
+                     "Тихая роскошь", "Мандариновый кейс"):
+            self.assertIn(name, bot.CAT_SUBS["Кейсы"])
+
+    def test_price_label_format(self):
+        for raw, want in (("1000", "1.000"), ("1000000", "1.000.000"),
+                          ("10000000", "10.000.000"), ("100000000", "100.000.000")):
+            self.assertIn(want, bot.price_label(raw), raw)
+
+    def test_game_identity_unique(self):
+        bot.init_db()
+        uid1, uid2 = 9001, 9002
+        bot.q("INSERT OR REPLACE INTO users (user_id, game_nick, game_id, first_seen, last_seen) VALUES (?,?,?,?,?)",
+              (uid1, bot.enc("Player_One"), bot.enc("123456"), 0, 0))
+        bot.sync_game_hashes()
+        nick_h = bot.uhash("player_one")
+        id_h = bot.uhash("123456")
+        self.assertTrue(bot.game_nick_taken(nick_h, uid2))
+        self.assertTrue(bot.game_id_taken(id_h, uid2))
+        self.assertFalse(bot.game_nick_taken(nick_h, uid1))   # себе можно оставить свой ник
+        self.assertFalse(bot.game_id_taken(id_h, uid1))
+        bot.q("DELETE FROM users WHERE user_id IN (?,?)", (uid1, uid2))
+
 
 class TestRoles(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        _fresh_bot()
         bot.init_db()
 
     def test_owner_absolute(self):

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100">
+<rect x="1" y="1" width="398" height="98" rx="6" fill="#fdfdf8" stroke="#161616" stroke-width="3"/>
+<rect x="8" y="8" width="352" height="84" fill="none" stroke="#161616" stroke-width="1.4" opacity=".55"/>
+<rect x="368" y="4" width="28" height="92" rx="3" fill="#00afca"/>
+<circle cx="382" cy="20" r="7" fill="#ffc800" opacity=".95"/>
+<text x="382" y="88" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">KZ</text>
+</svg>
